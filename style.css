@@ -1,0 +1,101 @@
+#calculator-box {
+    display: flex;
+    background-color: rgb(90, 89, 89);
+    width: 350px;
+    height: 600px;
+    flex-direction: column;
+    padding: 25px;
+    border-radius: 5%;
+    border: 4px solid black
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(110, 236, 255);
+}
+
+button {
+    background-color: rgb(246, 246, 246);
+    border: 2px solid black;
+    font-weight: bold;
+}
+
+#middle-container  {
+    display: flex;
+    flex-grow: 3;
+    align-items: center;
+}
+
+#operator-container {
+    display: flex;
+    flex-direction: column;;
+    flex-grow: 1;
+    justify-content: space-evenly;
+}
+
+#display {
+    flex-grow:  2.5;
+    background-color: white;
+    display: flex;
+    justify-content: right;
+    align-items: end;
+    font-weight: bold;
+    font-size: xx-large;
+    border: 3px solid black;
+}
+
+#bottom-container {
+    flex-grow: 0.5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#bottom-container > * {
+    padding: 5px 10px;
+    margin: 0px 4px;
+    border-radius: 15%;
+    margin: 2px;
+    height: 60px;
+    margin-top: 20px;
+    width: 80px;
+}
+
+#middle-container > * {
+    flex-grow: 1;
+}
+
+#operator-container > * {
+    margin: 11px 5px;
+    border-radius: 20%;
+    height: 60px;
+    width: 60px;
+
+}
+
+#number-container {
+    flex-grow : 2;
+    display: flex;
+    flex-direction: column;
+}
+#number-container > * {
+    flex-grow: 1;
+    display: flex;
+}
+
+.number-row > * {
+    margin: 15px 10px;
+    padding: 5px 15px;
+    background-color: white;
+    border-radius: 20%;
+    width: 70px;
+    height: 70px;
+}
+
+.number-row {
+    display: flex;
+    justify-content: space-evenly;
+}
