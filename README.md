@@ -1,2 +1,7 @@
-# Top-Calculator-
-the final project of the odin project foundations course creating a web calculator
+# WebCalculator TOP Project
+
+a web calculator that can perform basic arithmetic ( + - / *).
+
+## Live Preview
+
+
